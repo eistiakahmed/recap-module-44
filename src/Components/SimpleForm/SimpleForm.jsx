@@ -1,0 +1,24 @@
+const SimpleForm = () => {
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    console.log(event.target.name.value);
+    console.log(event.target.email.value);
+    console.log(event.target.password.value);
+  };
+
+  return (
+    <div>
+      <form onSubmit={handleSubmit}>
+        <input type="text" name="name" placeholder="Enter your name" />
+        <br />
+        <input type="email" name="email" placeholder="Enter your Email" />
+        <br />
+        <input type="password" name="password" placeholder="Enter Your Pass To Hack your Brain Power" />
+        <br />
+        <input type="submit" value="submit" />
+      </form>
+    </div>
+  );
+};
+
+export default SimpleForm;
